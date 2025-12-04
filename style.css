@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(8,300px);
+    grid-template-rows: repeat(8,300px);
+    gap: 10px;
+    position: relative;
+}
+.grid-item{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(25, 26, 25);
+    border: 5px solid rgb(0, 0, 0);
+}
+.white{
+    background-color: white;
+}
+.alpa{
+    font-size: 80px;
+    position: absolute;
+    top: -90px;
+    height: 40px;
+    letter-spacing: 270px;
+    left: 150px;
+}
+.alpa2{
+    font-size: 80px;
+    position: absolute;
+    bottom: -40px;
+    height: 40px;
+    letter-spacing: 270px;
+    left: 150px;
+}
+.number{
+    position: absolute;
+    left: -1310px;
+    bottom: 1350px;
+    letter-spacing: 270px;
+    font-size: 80px;
+    transform: rotate(-90deg);
+
+}
+.number2{
+    position: absolute;
+    right: -1300px;
+    bottom: 1050px;
+    letter-spacing: 270px;
+    font-size: 80px;
+    transform: rotate(90deg);
+
+}
+.taxta {
+    border: 15px solid yellow;
+}
